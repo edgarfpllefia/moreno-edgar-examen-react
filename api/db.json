@@ -1,0 +1,47 @@
+{
+  "$schema": "./node_modules/json-server/schema.json",
+  "posts": [
+    {
+      "title": "hola",
+      "views": 200,
+      "id": "4776"
+    },
+    {
+      "id": "d1a7",
+      "title": "hola",
+      "views": "4"
+    },
+    {
+      "id": "c2fd",
+      "title": "edgar",
+      "views": "7"
+    },
+    {
+      "id": "abbe",
+      "title": "javi",
+      "views": "9"
+    }
+  ],
+  "comments": [
+    {
+      "id": "1",
+      "text": "a comment about post 1",
+      "postId": null
+    },
+    {
+      "id": "2",
+      "text": "another comment about post 1",
+      "postId": null
+    }
+  ],
+  "profile": {
+    "name": "typicode"
+  },
+  "users": [
+    {
+      "id": "1",
+      "username": "admin",
+      "password": "123"
+    }
+  ]
+}
